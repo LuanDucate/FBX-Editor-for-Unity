@@ -12,8 +12,6 @@ A Unity Editor tool to fix rotation and scale issues when importing FBX files fr
 
 When importing FBX files from software like Blender or 3DS Max, models often appear with incorrect rotation (usually X: -90°). This tool provides quick and easy solutions to fix these import issues.
 
-![Before and After](https://user-images.githubusercontent.com/placeholder/fbx-editor-preview.png)
-
 ## ✨ Features
 
 - **Quick Fix** - One-click solution for the common X: -90° rotation problem
@@ -29,11 +27,6 @@ When importing FBX files from software like Blender or 3DS Max, models often app
 1. Download or clone this repository
 2. Copy the `Editor` folder into your Unity project's `Assets` folder
 3. The tools will appear automatically in `Tools > FBX Editor`
-
-### Method 2: Unity Package
-1. Download the `.unitypackage` file from [Releases](../../releases)
-2. In Unity, go to `Assets > Import Package > Custom Package`
-3. Select the downloaded package and click Import
 
 ## 🚀 Quick Start
 
